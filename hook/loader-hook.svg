@@ -8,13 +8,13 @@
     <path d="M0,0V500M50,0V500M100,0V500M150,0V500M200,0V500M250,0V500M300,0V500M350,0V500M400,0V500M0,0H400M0,50H400M0,100H400M0,150H400M0,200H400M0,250H400M0,300H400M0,350H400M0,400H400M0,450H400M0,500H400" stroke="#e3e8ef" stroke-width="1"/>
     <rect x="0" y="0" width="400" height="500" fill="none" stroke="#999" stroke-dasharray="6 4"/>
     <g transform="scale(100)">
-      <path d="M0,0.25 Q0,0 0.25,0 L3.75,0 Q4,0 4,0.25 L4,1.9 L3.85,2.0 L3.45,2.0 L3.25,1.7 L3.25,0.95 A0.2,0.2 0 0 0 3.05,0.75 L2.7,0.75 A0.2,0.2 0 0 0 2.5,0.95 L2.5,1.8 Q2.5,2.0 2.3,2.0 L1.7,2.0 A0.2,0.2 0 0 0 1.5,2.2 L1.5,4.75 Q1.5,5 1.25,5 L0.25,5 Q0,5 0,4.75 Z" fill="#cfe3ff" stroke="#1a4fa0" stroke-width="0.025" stroke-linejoin="round"/>
+      <path d="M0,0.25 Q0,0 0.25,0 L3.75,0 Q4,0 4,0.25 L4,1.9 L3.85,2.0 L2.95,2.0 L2.75,1.7 L2.75,0.85 A0.1,0.1 0 0 0 2.65,0.75 L2.6,0.75 A0.1,0.1 0 0 0 2.5,0.85 L2.5,1.8 L2.35,2.0 L1.7,2.0 A0.2,0.2 0 0 0 1.5,2.2 L1.5,4.75 Q1.5,5 1.25,5 L0.25,5 Q0,5 0,4.75 Z" fill="#cfe3ff" stroke="#1a4fa0" stroke-width="0.025" stroke-linejoin="round"/>
       <g fill="#fff" stroke="#1a4fa0" stroke-width="0.02"><circle cx="0.5" cy="1.0" r="0.085"/><circle cx="1.0" cy="1.0" r="0.085"/><circle cx="0.5" cy="1.5" r="0.085"/><circle cx="1.0" cy="1.5" r="0.085"/><circle cx="0.5" cy="2.0" r="0.085"/><circle cx="1.0" cy="2.0" r="0.085"/><circle cx="0.5" cy="2.5" r="0.085"/><circle cx="1.0" cy="2.5" r="0.085"/><circle cx="0.5" cy="3.0" r="0.085"/><circle cx="1.0" cy="3.0" r="0.085"/><circle cx="0.5" cy="3.5" r="0.085"/><circle cx="1.0" cy="3.5" r="0.085"/><circle cx="0.5" cy="4.0" r="0.085"/><circle cx="1.0" cy="4.0" r="0.085"/><circle cx="0.5" cy="4.5" r="0.085"/><circle cx="1.0" cy="4.5" r="0.085"/></g>
     </g>
     <g font-size="13" fill="#123">
-      <text x="287" y="130" text-anchor="middle" font-weight="bold">GAP</text>
-      <text x="287" y="146" text-anchor="middle">G*</text>
-      <text x="362" y="130" text-anchor="middle">lip</text>
+      <text x="262" y="60" text-anchor="middle" font-weight="bold" fill="#c0392b">GAP ↓</text>
+      
+      <text x="337" y="130" text-anchor="middle">lip</text>
       <text x="27" y="300" font-size="11" text-anchor="middle" transform="rotate(-90 27 300)">mount plate – #8 holes, 0.5" pitch</text>
       <text x="215" y="300" font-size="12">scrap (not used)</text>
       <text x="410" y="215" font-size="12">← lead-in chamfer</text>
@@ -23,16 +23,16 @@
       <path d="M0,-18H400M0,-24V-12M400,-24V-12"/>
       <path d="M-22,0V500M-28,0H-16M-28,500H-16"/>
       <path d="M0,525H150M0,519V531M150,519V531"/>
-      <path d="M250,235H325M250,229V241M325,229V241"/>
-      <path d="M325,260H400M325,254V266M400,254V266"/>
+      <path d="M250,235H275M250,229V241M275,229V241"/>
+      <path d="M275,260H400M275,254V266M400,254V266"/>
       <path d="M425,0V75M419,0H431M419,75H431M425,75V200M419,200H431"/>
     </g>
     <g font-size="13" fill="#c0392b">
       <text x="200" y="-24" text-anchor="middle">4.00</text>
       <text x="-30" y="250" text-anchor="middle" transform="rotate(-90 -30 250)">5.00</text>
       <text x="75" y="545" text-anchor="middle">1.50</text>
-      <text x="287" y="253" text-anchor="middle">0.75*</text>
-      <text x="362" y="278" text-anchor="middle">0.75</text>
+      <text x="262" y="253" text-anchor="middle">0.25*</text>
+      <text x="337" y="278" text-anchor="middle">1.25</text>
       <text x="437" y="42">0.75</text>
       <text x="437" y="142">1.25 lip</text>
       <text x="437" y="158">depth</text>
@@ -42,21 +42,21 @@
   <g transform="translate(640,150)">
     <text x="0" y="-30" font-size="16" font-weight="bold">How it hooks on</text>
     <g transform="scale(60)">
-      <rect x="2.53" y="0.78" width="0.69" height="5.2" fill="#d5d5d5" stroke="#666" stroke-width="0.02"/>
-      <path d="M0,0.25 Q0,0 0.25,0 L3.75,0 Q4,0 4,0.25 L4,1.9 L3.85,2.0 L3.45,2.0 L3.25,1.7 L3.25,0.95 A0.2,0.2 0 0 0 3.05,0.75 L2.7,0.75 A0.2,0.2 0 0 0 2.5,0.95 L2.5,1.8 Q2.5,2.0 2.3,2.0 L1.7,2.0 A0.2,0.2 0 0 0 1.5,2.2 L1.5,4.75 Q1.5,5 1.25,5 L0.25,5 Q0,5 0,4.75 Z" fill="#cfe3ff" fill-opacity="0.9" stroke="#1a4fa0" stroke-width="0.04" stroke-linejoin="round"/>
+      <rect x="2.53" y="0.78" width="0.19" height="5.2" fill="#d5d5d5" stroke="#666" stroke-width="0.02"/>
+      <path d="M0,0.25 Q0,0 0.25,0 L3.75,0 Q4,0 4,0.25 L4,1.9 L3.85,2.0 L2.95,2.0 L2.75,1.7 L2.75,0.85 A0.1,0.1 0 0 0 2.65,0.75 L2.6,0.75 A0.1,0.1 0 0 0 2.5,0.85 L2.5,1.8 L2.35,2.0 L1.7,2.0 A0.2,0.2 0 0 0 1.5,2.2 L1.5,4.75 Q1.5,5 1.25,5 L0.25,5 Q0,5 0,4.75 Z" fill="#cfe3ff" fill-opacity="0.9" stroke="#1a4fa0" stroke-width="0.04" stroke-linejoin="round"/>
     </g>
     <path d="M175,-10V30" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
     <text x="165" y="10" font-size="12" text-anchor="end">drop down</text>
-    <text x="232" y="250" font-size="13">loader wall</text>
-    <text x="232" y="266" font-size="12" fill="#555">(thickness T)</text>
-    <path d="M228,246H200" stroke="#333" marker-end="url(#a)"/>
+    <text x="232" y="250" font-size="13">loader front plate</text>
+    <text x="232" y="266" font-size="12" fill="#555">top edge 11.85"</text><text x="232" y="281" font-size="12" fill="#555">above the tiles</text>
+    <path d="M228,246H180" stroke="#333" marker-end="url(#a)"/>
     <text x="0" y="400" font-size="13">The mount plate bolts to your robot</text>
     <text x="0" y="418" font-size="13">(C-channel or standoffs). Drive up, then</text>
-    <text x="0" y="436" font-size="13">drop the gap over the loader wall.</text>
+    <text x="0" y="436" font-size="13">drop the gap over the plate top edge.</text>
   </g>
 
   <g font-size="13" fill="#333">
-    <text x="30" y="700">* GAP G = loader wall thickness T + about 1/16" clearance. 0.75" is a placeholder: measure the real loader and change G.</text>
-    <text x="30" y="720">The 0.2" rounded inside corners stop the plastic from cracking. Check your Override manual's rules on plastic parts.</text>
+    <text x="30" y="700">* GAP 0.25" fits a front plate up to about 3/16" thick. Appendix A does not give the plate thickness, so measure it (G = T + 1/16").</text>
+    <text x="30" y="720">Loader (Appendix A): 3.39" tube, 4.02" wide base, 22.97" tall. Rounded inside corners stop cracking. Check your Override manual's rules on plastic parts.</text>
   </g>
 </svg>
