@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="760" viewBox="0 0 1000 760" font-family="Arial, sans-serif">
+  <rect width="1000" height="760" fill="#fff"/>
+  <defs><marker id="a" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0,0L8,4L0,8Z" fill="#333"/></marker></defs>
+  <text x="30" y="40" font-size="24" font-weight="bold">Loader alignment guide (5" × 4" plastic sheet)</text>
+  <text x="30" y="66" font-size="14" fill="#555">Top view, dimensions in inches, grid = 0.5". Mount it flat on the robot. The notch matches the loader's trapezoid footprint.</text>
+
+  <g transform="translate(70,130)">
+    <path d="M0,0V400M50,0V400M100,0V400M150,0V400M200,0V400M250,0V400M300,0V400M350,0V400M400,0V400M450,0V400M500,0V400M0,0H500M0,50H500M0,100H500M0,150H500M0,200H500M0,250H500M0,300H500M0,350H500M0,400H500" stroke="#e3e8ef" stroke-width="1"/>
+    <g transform="scale(100)">
+      <path d="M0.25,0 L4.75,0 Q5,0 5,0.25 L5,3.85 Q5,4 4.85,4 L4.6,4 L4.265,3.6 L4.0625,2.25 Q4.04,2.1 3.9,2.1 L1.1,2.1 Q0.96,2.1 0.9375,2.25 L0.735,3.6 L0.4,4 L0.15,4 Q0,4 0,3.85 L0,0.25 Q0,0 0.25,0 Z" fill="#cfe3ff" stroke="#1a4fa0" stroke-width="0.025" stroke-linejoin="round"/>
+      <g fill="#fff" stroke="#1a4fa0" stroke-width="0.02"><circle cx="0.5" cy="0.5" r="0.085"/><circle cx="1.0" cy="0.5" r="0.085"/><circle cx="1.5" cy="0.5" r="0.085"/><circle cx="2.0" cy="0.5" r="0.085"/><circle cx="2.5" cy="0.5" r="0.085"/><circle cx="3.0" cy="0.5" r="0.085"/><circle cx="3.5" cy="0.5" r="0.085"/><circle cx="4.0" cy="0.5" r="0.085"/><circle cx="4.5" cy="0.5" r="0.085"/><circle cx="0.5" cy="1.0" r="0.085"/><circle cx="1.0" cy="1.0" r="0.085"/><circle cx="1.5" cy="1.0" r="0.085"/><circle cx="2.0" cy="1.0" r="0.085"/><circle cx="2.5" cy="1.0" r="0.085"/><circle cx="3.0" cy="1.0" r="0.085"/><circle cx="3.5" cy="1.0" r="0.085"/><circle cx="4.0" cy="1.0" r="0.085"/><circle cx="4.5" cy="1.0" r="0.085"/><circle cx="0.5" cy="1.5" r="0.085"/><circle cx="1.0" cy="1.5" r="0.085"/><circle cx="1.5" cy="1.5" r="0.085"/><circle cx="2.0" cy="1.5" r="0.085"/><circle cx="2.5" cy="1.5" r="0.085"/><circle cx="3.0" cy="1.5" r="0.085"/><circle cx="3.5" cy="1.5" r="0.085"/><circle cx="4.0" cy="1.5" r="0.085"/><circle cx="4.5" cy="1.5" r="0.085"/></g>
+    </g>
+    <text x="250" y="190" font-size="13" text-anchor="middle">mount area: 27 × #8 holes, 0.5" pitch (bolts to C-channel)</text>
+    <text x="250" y="300" font-size="15" font-weight="bold" fill="#c0392b" text-anchor="middle">LOADER NOTCH</text>
+    <text x="250" y="318" font-size="12" text-anchor="middle">sides angled to match the loader's 3"→4" taper</text>
+    <g stroke="#c0392b" stroke-width="1.2" fill="none">
+      <path d="M0,-18H500M0,-24V-12M500,-24V-12"/>
+      <path d="M-22,0V400M-28,0H-16M-28,400H-16"/>
+      <path d="M93.75,228H406.25M93.75,222V234M406.25,222V234"/>
+      <path d="M40,425H460M40,419V431M460,419V431"/>
+      <path d="M525,210V360M519,210H531M519,360H531M525,360V400M519,400H531"/>
+    </g>
+    <g font-size="13" fill="#c0392b">
+      <text x="250" y="-24" text-anchor="middle">5.00</text>
+      <text x="-30" y="200" text-anchor="middle" transform="rotate(-90 -30 200)">4.00</text>
+      <text x="250" y="250" text-anchor="middle">3.125 (fits the 3" end)</text>
+      <text x="250" y="445" text-anchor="middle">4.20 flared mouth</text>
+      <text x="535" y="290">1.50 fit</text>
+      <text x="535" y="385">0.40 flare</text>
+    </g>
+  </g>
+
+  <g transform="translate(700,110)">
+    <text x="0" y="0" font-size="16" font-weight="bold">How it aligns (top view)</text>
+    <g transform="translate(10,40) scale(50)">
+      <rect x="-0.2" y="-1.4" width="5.4" height="1.3" fill="#eee" stroke="#888" stroke-width="0.02"/>
+      <path d="M0.25,0 L4.75,0 Q5,0 5,0.25 L5,3.85 Q5,4 4.85,4 L4.6,4 L4.265,3.6 L4.0625,2.25 Q4.04,2.1 3.9,2.1 L1.1,2.1 Q0.96,2.1 0.9375,2.25 L0.735,3.6 L0.4,4 L0.15,4 Q0,4 0,3.85 L0,0.25 Q0,0 0.25,0 Z" fill="#cfe3ff" stroke="#1a4fa0" stroke-width="0.04" stroke-linejoin="round"/>
+      <path d="M1.0,2.16 L4.0,2.16 L4.5,5.9 L0.5,5.9 Z" fill="#d5d5d5" fill-opacity="0.9" stroke="#666" stroke-width="0.03"/>
+    </g>
+    <text x="135" y="20" font-size="12" text-anchor="middle" fill="#555">robot</text>
+    <text x="135" y="255" font-size="13" text-anchor="middle">loader</text>
+    <text x="135" y="271" font-size="11" text-anchor="middle" fill="#555">3" end toward robot</text>
+    <path d="M135,360V330" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+    <text x="0" y="400" font-size="13">Drive straight at the loader. The flared</text>
+    <text x="0" y="418" font-size="13">mouth catches it, and the angled sides</text>
+    <text x="0" y="436" font-size="13">slide the robot sideways until it is centered.</text>
+  </g>
+
+  <g font-size="13" fill="#333">
+    <text x="30" y="660">Loader footprint: 3" at one end, 4" at the other, 3.75" deep (3.74" in Appendix A). The notch covers the first 1.5" of the sides,</text>
+    <text x="30" y="680">with 1/16" clearance each side. It assumes the 3" end faces your robot. If the 4" end faces your robot, tell me and I'll redraw it.</text>
+    <text x="30" y="700">Mount the guide below the loader's bottom opening (under 3.25") so it doesn't block the cups. Check the manual's plastic rules.</text>
+  </g>
+</svg>
